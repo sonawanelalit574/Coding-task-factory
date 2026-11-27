@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.vscode/
+click-source/
+click-feature-worktree/
+generated_tasks/*/tests/__pycache__/

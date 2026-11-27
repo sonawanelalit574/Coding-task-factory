@@ -1,0 +1,12 @@
+FROM python:3.12-slim
+
+RUN apt-get update \
+    && apt-get install -y --no-install-recommends git \
+    && rm -rf /var/lib/apt/lists/*
+
+WORKDIR {{REPOSITORY_DIR}}
+RUN git clone --no-checkout {{REPOSITORY_URL}} . \
+    && git checkout --detach {{BASELINE_COMMIT}} \
+    && test "$(git rev-parse HEAD)" = "{{BASELINE_COMMIT}}" \
+    && python -m pip install --no-cache-dir -e . pytest==8.4.1
+

@@ -1,0 +1,26 @@
+{
+  "task_id": "click-group-command-aliases",
+  "title": "Add scoped command aliases to Click groups",
+  "repo_url": "https://github.com/pallets/click",
+  "repo_version": "8.3.1",
+  "baseline_commit": "1d038f270701498433cb432f54db89f95f07a845",
+  "difficulty": "medium",
+  "category": "programming",
+  "tags": [
+    "python",
+    "click",
+    "feature-development",
+    "command-line"
+  ],
+  "repository_dir": "/workspace/click",
+  "regression_tests": [
+    "tests/test_commands.py",
+    "tests/test_formatting.py"
+  ],
+  "assets": {
+    "instruction": "instruction.md",
+    "dockerfile_template": "Dockerfile.template",
+    "feature_tests": "test_feature.py",
+    "reference_patch": "reference.patch"
+  }
+}
